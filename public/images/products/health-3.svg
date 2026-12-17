@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Meadow and Paw CALMING BLEND">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#eaf1fa"/>
+      <stop offset="1" stop-color="#d3e1f2"/>
+    </radialGradient>
+    <linearGradient id="prod" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3a68a3"/>
+      <stop offset="0.16" stop-color="#5b8fd1"/>
+      <stop offset="0.5" stop-color="#93b9e6"/>
+      <stop offset="0.84" stop-color="#5b8fd1"/>
+      <stop offset="1" stop-color="#3a68a3"/>
+    </linearGradient>
+    <linearGradient id="prodv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93b9e6"/>
+      <stop offset="0.5" stop-color="#5b8fd1"/>
+      <stop offset="1" stop-color="#3a68a3"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b6bdc2"/>
+      <stop offset="0.18" stop-color="#eef1f3"/>
+      <stop offset="0.5" stop-color="#f9fbfc"/>
+      <stop offset="0.82" stop-color="#e1e6e9"/>
+      <stop offset="1" stop-color="#a7aeb3"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="drop" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#1f3528" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="322" cy="76" r="96" fill="#93b9e6" opacity="0.16"/>
+  <circle cx="66" cy="336" r="78" fill="#93b9e6" opacity="0.13"/>
+  <ellipse cx="200" cy="356" rx="116" ry="18" fill="#1f3528" opacity="0.18" filter="url(#soft)"/>
+  <g filter="url(#drop)">
+    <path d="M110 212 A90 26 0 0 0 290 212 L266 302 Q264 322 244 322 L156 322 Q136 322 134 302 Z" fill="url(#prodv)"/>
+    <ellipse cx="200" cy="212" rx="90" ry="26" fill="#93b9e6"/>
+    <ellipse cx="200" cy="212" rx="90" ry="26" fill="none" stroke="#3a68a3" stroke-opacity="0.25"/>
+    <ellipse cx="200" cy="212" rx="79" ry="21" fill="#3a68a3" opacity="0.22"/>
+    <ellipse cx="176" cy="205" rx="9.5" ry="6.4" fill="#c98a4a" stroke="#7c5218" stroke-opacity="0.35"/><ellipse cx="196" cy="200" rx="9.5" ry="6.4" fill="#a9762f" stroke="#7c5218" stroke-opacity="0.35"/><ellipse cx="216" cy="205" rx="9.5" ry="6.4" fill="#d9a45e" stroke="#7c5218" stroke-opacity="0.35"/><ellipse cx="186" cy="212" rx="9.5" ry="6.4" fill="#b57c34" stroke="#7c5218" stroke-opacity="0.35"/><ellipse cx="206" cy="213" rx="9.5" ry="6.4" fill="#c98a4a" stroke="#7c5218" stroke-opacity="0.35"/><ellipse cx="226" cy="211" rx="9.5" ry="6.4" fill="#a9762f" stroke="#7c5218" stroke-opacity="0.35"/><ellipse cx="166" cy="212" rx="9.5" ry="6.4" fill="#d9a45e" stroke="#7c5218" stroke-opacity="0.35"/><ellipse cx="236" cy="210" rx="9.5" ry="6.4" fill="#b57c34" stroke="#7c5218" stroke-opacity="0.35"/><ellipse cx="196" cy="214" rx="9.5" ry="6.4" fill="#d9a45e" stroke="#7c5218" stroke-opacity="0.35"/><ellipse cx="216" cy="215" rx="9.5" ry="6.4" fill="#b57c34" stroke="#7c5218" stroke-opacity="0.35"/>
+    <path d="M110 212 A90 26 0 0 0 290 212 L266 302 Q264 322 244 322 L156 322 Q136 322 134 302 Z" fill="none"/>
+    <path d="M134 248 L266 248 L262 300 Q260 318 243 318 L157 318 Q140 318 138 300 Z" fill="#ffffff" opacity="0.95"/>
+    
+  <g transform="translate(200 268) scale(0.7)" fill="#e8a87c">
+    <ellipse cx="-9" cy="-6" rx="4.2" ry="5.2"/>
+    <ellipse cx="0" cy="-9.5" rx="4.2" ry="5.2"/>
+    <ellipse cx="9" cy="-6" rx="4.2" ry="5.2"/>
+    <ellipse cx="0" cy="6.5" rx="8" ry="6.6"/>
+  </g>
+    <text x="200" y="291" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a68a3">CALMING</text>
+    <text x="200" y="305" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="0.8" fill="#3a68a3" opacity="0.8">BLEND</text>
+  </g></svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Meadow and Paw KITTEN GROWTH">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#fdeef2"/>
+      <stop offset="1" stop-color="#f5d5de"/>
+    </radialGradient>
+    <linearGradient id="prod" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a5527a"/>
+      <stop offset="0.16" stop-color="#d1789b"/>
+      <stop offset="0.5" stop-color="#eda9c1"/>
+      <stop offset="0.84" stop-color="#d1789b"/>
+      <stop offset="1" stop-color="#a5527a"/>
+    </linearGradient>
+    <linearGradient id="prodv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eda9c1"/>
+      <stop offset="0.5" stop-color="#d1789b"/>
+      <stop offset="1" stop-color="#a5527a"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b6bdc2"/>
+      <stop offset="0.18" stop-color="#eef1f3"/>
+      <stop offset="0.5" stop-color="#f9fbfc"/>
+      <stop offset="0.82" stop-color="#e1e6e9"/>
+      <stop offset="1" stop-color="#a7aeb3"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="drop" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#1f3528" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="322" cy="76" r="96" fill="#eda9c1" opacity="0.16"/>
+  <circle cx="66" cy="336" r="78" fill="#eda9c1" opacity="0.13"/>
+  <ellipse cx="200" cy="356" rx="116" ry="18" fill="#1f3528" opacity="0.18" filter="url(#soft)"/>
+  <g filter="url(#drop)">
+    <rect x="128" y="96" width="144" height="26" rx="5" fill="#a5527a"/>
+    <rect x="128" y="96" width="144" height="8" rx="4" fill="#d1789b" opacity="0.55"/>
+    <path d="M133 118 L267 118 L285 334 Q286 350 269 350 L131 350 Q114 350 115 334 Z" fill="url(#prod)"/>
+    <path d="M133 118 L162 118 L174 350 L131 350 Q114 350 115 334 Z" fill="#000" opacity="0.07"/>
+    <path d="M267 118 L238 118 L226 350 L269 350 Q286 350 285 334 Z" fill="#000" opacity="0.07"/>
+    <rect x="149" y="126" width="12" height="212" rx="6" fill="#fff" opacity="0.18"/>
+    <line x1="129" y1="133" x2="271" y2="133" stroke="#a5527a" stroke-width="2" stroke-dasharray="4 3" opacity="0.45"/>
+    <rect x="156" y="152" width="88" height="154" rx="13" fill="#ffffff" opacity="0.98"/>
+    <rect x="156" y="152" width="88" height="154" rx="13" fill="none" stroke="#a5527a" stroke-opacity="0.12"/>
+    
+  <g transform="translate(200 186) scale(1.05)" fill="#3f6b4e">
+    <ellipse cx="-9" cy="-6" rx="4.2" ry="5.2"/>
+    <ellipse cx="0" cy="-9.5" rx="4.2" ry="5.2"/>
+    <ellipse cx="9" cy="-6" rx="4.2" ry="5.2"/>
+    <ellipse cx="0" cy="6.5" rx="8" ry="6.6"/>
+  </g>
+    <text x="200" y="214" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" letter-spacing="1.4" fill="#a5527a" opacity="0.72">MEADOW &amp; PAW</text>
+    <line x1="174" y1="222" x2="226" y2="222" stroke="#3f6b4e" stroke-width="2"/>
+    <text x="200" y="246" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#a5527a">KITTEN</text>
+    <text x="200" y="266" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#a5527a">GROWTH</text>
+    <text x="200" y="288" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="7" letter-spacing="1.4" fill="#a5527a" opacity="0.6">PREMIUM CAT FOOD</text>
+  </g></svg>

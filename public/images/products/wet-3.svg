@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Meadow and Paw VEGGIE WHOLESOME STEW">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#eef6ea"/>
+      <stop offset="1" stop-color="#d9ebd0"/>
+    </radialGradient>
+    <linearGradient id="prod" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#598a47"/>
+      <stop offset="0.16" stop-color="#7fb069"/>
+      <stop offset="0.5" stop-color="#a9cf95"/>
+      <stop offset="0.84" stop-color="#7fb069"/>
+      <stop offset="1" stop-color="#598a47"/>
+    </linearGradient>
+    <linearGradient id="prodv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9cf95"/>
+      <stop offset="0.5" stop-color="#7fb069"/>
+      <stop offset="1" stop-color="#598a47"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b6bdc2"/>
+      <stop offset="0.18" stop-color="#eef1f3"/>
+      <stop offset="0.5" stop-color="#f9fbfc"/>
+      <stop offset="0.82" stop-color="#e1e6e9"/>
+      <stop offset="1" stop-color="#a7aeb3"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="drop" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#1f3528" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="322" cy="76" r="96" fill="#a9cf95" opacity="0.16"/>
+  <circle cx="66" cy="336" r="78" fill="#a9cf95" opacity="0.13"/>
+  <ellipse cx="200" cy="356" rx="116" ry="18" fill="#1f3528" opacity="0.18" filter="url(#soft)"/>
+  <g filter="url(#drop)">
+    <path d="M120 150 L120 316 A80 16 0 0 0 280 316 L280 150 Z" fill="url(#metal)"/>
+    <ellipse cx="200" cy="316" rx="80" ry="16" fill="#9aa1a6"/>
+    <path d="M120 184 L120 274 A80 16 0 0 0 280 274 L280 184 Z" fill="#ffffff" opacity="0.97"/>
+    <rect x="120" y="182" width="160" height="4" fill="#598a47"/>
+    <rect x="120" y="186" width="160" height="3" fill="#c98a4a" opacity="0.65"/>
+    <rect x="138" y="156" width="13" height="150" rx="6" fill="#fff" opacity="0.30"/>
+    
+  <g transform="translate(200 212) scale(0.72)" fill="#c98a4a">
+    <ellipse cx="-9" cy="-6" rx="4.2" ry="5.2"/>
+    <ellipse cx="0" cy="-9.5" rx="4.2" ry="5.2"/>
+    <ellipse cx="9" cy="-6" rx="4.2" ry="5.2"/>
+    <ellipse cx="0" cy="6.5" rx="8" ry="6.6"/>
+  </g>
+    <text x="200" y="234" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8" letter-spacing="1.4" fill="#598a47" opacity="0.72">MEADOW &amp; PAW</text>
+    <text x="200" y="256" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#598a47">VEGGIE</text>
+    <text x="200" y="272" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#598a47" opacity="0.8">WHOLESOME STEW</text>
+    <ellipse cx="200" cy="150" rx="80" ry="17" fill="url(#metal)"/>
+    <ellipse cx="200" cy="150" rx="64" ry="12" fill="#cfd5d8"/>
+    <ellipse cx="200" cy="150" rx="64" ry="12" fill="none" stroke="#aab1b6"/>
+    <ellipse cx="200" cy="149" rx="50" ry="8.5" fill="#c1c7cb"/>
+    <ellipse cx="200" cy="147" rx="15" ry="5" fill="#9aa1a6"/>
+    <rect x="193" y="146" width="14" height="3.4" rx="1.7" fill="#7f868b"/>
+  </g></svg>
