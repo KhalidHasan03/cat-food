@@ -13,7 +13,7 @@ import { storageUrl } from '@/lib/supabase'
 export function AdminProductFormPage() {
   const { id } = useParams<{ id: string }>()
   const isEditing = Boolean(id)
-  const { data: products, isLoading } = useProducts()
+  const { data: products, isLoading } = useProducts(true)
   const { data: categories } = useCategories()
   const invalidate = useInvalidateCatalog()
   const showToast = useUIStore((s) => s.showToast)

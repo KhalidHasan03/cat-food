@@ -11,7 +11,7 @@ import { useUIStore } from '@/store/ui'
 import { formatBDT } from '@/lib/format'
 
 export function AdminProductsPage() {
-  const { data: products, isLoading } = useProducts()
+  const { data: products, isLoading } = useProducts(true)
   const invalidate = useInvalidateCatalog()
   const showToast = useUIStore((s) => s.showToast)
   const [confirming, setConfirming] = useState<string | null>(null)

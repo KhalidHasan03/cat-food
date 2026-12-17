@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { SlidersHorizontal, X } from 'lucide-react'
+import { Search, SlidersHorizontal, X } from 'lucide-react'
 import { useCategories, useProducts } from '@/hooks/useCatalog'
 import { ProductCard, ProductCardSkeleton } from '@/components/product/ProductCard'
 import { Badge } from '@/components/ui/Badge'
@@ -29,13 +29,14 @@ export function ShopPage() {
 
   const activeCategory = params.get('category') ?? 'all'
   const search = params.get('search') ?? ''
+  const minPrice = params.get('minPrice') ?? ''
+  const maxPrice = params.get('maxPrice') ?? ''
   const [sort, setSort] = useState('featured')
 
   const setCategory = (slug: string) => {
     const next = new URLSearchParams(params)
     if (slug === 'all') next.delete('category')
     else next.set('category', slug)
-    if (next.get('search')) next.delete('search')
     setParams(next)
   }
 
@@ -63,6 +64,14 @@ export function ShopPage() {
       const cat = categories?.find((c) => c.slug === activeCategory)
       result = result.filter((p) => p.category_id === (cat?.id ?? activeCategory) || p.category?.slug === activeCategory)
     }
+    const minimum = minPrice === '' ? null : Number(minPrice)
+    const maximum = maxPrice === '' ? null : Number(maxPrice)
+    if (minimum !== null && Number.isFinite(minimum)) {
+      result = result.filter((p) => p.price >= minimum)
+    }
+    if (maximum !== null && Number.isFinite(maximum)) {
+      result = result.filter((p) => p.price <= maximum)
+    }
     switch (sort) {
       case 'price-asc':
         result = [...result].sort((a, b) => a.price - b.price)
@@ -79,7 +88,16 @@ export function ShopPage() {
         )
     }
     return result
-  }, [products, search, activeCategory, categories, sort])
+  }, [products, search, activeCategory, categories, minPrice, maxPrice, sort])
+
+  const setPrice = (key: 'minPrice' | 'maxPrice', value: string) => {
+    const next = new URLSearchParams(params)
+    if (value === '') next.delete(key)
+    else next.set(key, value)
+    setParams(next)
+  }
+
+  const hasFilters = activeCategory !== 'all' || Boolean(search) || Boolean(minPrice) || Boolean(maxPrice)
 
   const [showFilters, setShowFilters] = useState(false)
 
@@ -111,6 +129,13 @@ export function ShopPage() {
             aria-label="Search products"
             className="h-11 w-full rounded-full border-2 border-sand bg-white px-5 text-sm outline-none transition-colors focus:border-meadow-400"
           />
+          <button
+            type="submit"
+            aria-label="Search products"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-meadow-600 text-cream transition-colors hover:bg-meadow-700"
+          >
+            <Search className="h-4 w-4" aria-hidden="true" />
+          </button>
         </form>
         <div className="flex items-center gap-2">
           <button
@@ -158,12 +183,42 @@ export function ShopPage() {
             {c.name}
           </CategoryChip>
         ))}
+        <div className="flex w-full flex-wrap items-center gap-3 pt-2 sm:w-auto sm:pt-0">
+          <label className="flex items-center gap-2 text-sm text-ink-soft">
+            <span>Min ৳</span>
+            <input
+              aria-label="Minimum price"
+              type="number"
+              min="0"
+              inputMode="numeric"
+              value={minPrice}
+              onChange={(e) => setPrice('minPrice', e.target.value)}
+              className="h-10 w-24 rounded-full border-2 border-sand bg-white px-3 text-sm text-ink outline-none focus:border-meadow-400"
+            />
+          </label>
+          <label className="flex items-center gap-2 text-sm text-ink-soft">
+            <span>Max ৳</span>
+            <input
+              aria-label="Maximum price"
+              type="number"
+              min="0"
+              inputMode="numeric"
+              value={maxPrice}
+              onChange={(e) => setPrice('maxPrice', e.target.value)}
+              className="h-10 w-24 rounded-full border-2 border-sand bg-white px-3 text-sm text-ink outline-none focus:border-meadow-400"
+            />
+          </label>
+        </div>
       </div>
 
-      {(activeCategory !== 'all' || search) && (
+      {hasFilters && (
         <div className="mb-8 flex flex-wrap items-center gap-2">
           <Badge tone="leaf" className="normal-case tracking-normal">
-            {search ? `Search: ${search}` : categories?.find((c) => c.slug === activeCategory)?.name ?? activeCategory}
+            {[
+              search && `Search: ${search}`,
+              activeCategory !== 'all' && (categories?.find((c) => c.slug === activeCategory)?.name ?? activeCategory),
+              (minPrice || maxPrice) && `Price: ${minPrice ? `৳${minPrice}` : 'any'}–${maxPrice ? `৳${maxPrice}` : 'any'}`,
+            ].filter(Boolean).join(' · ')}
           </Badge>
           <button
             onClick={() => {
