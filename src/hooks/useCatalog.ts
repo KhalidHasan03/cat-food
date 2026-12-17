@@ -50,17 +50,20 @@ export function useCategories() {
   })
 }
 
-export function useProducts() {
+export function useProducts(includeInactive = false) {
   return useQuery({
-    queryKey: ['products'],
+    queryKey: ['products', { includeInactive }],
     queryFn: async (): Promise<Product[]> => {
-      if (!isSupabaseConfigured || !supabase) return FAKE_PRODUCTS
+      if (!isSupabaseConfigured || !supabase) {
+        return includeInactive ? FAKE_PRODUCTS : FAKE_PRODUCTS.filter((product) => product.is_active)
+      }
       const { data, error } = await supabase
         .from('products')
         .select('*, category:categories(name, slug)')
         .order('created_at', { ascending: false })
       if (error) throw error
-      return (data ?? []).map((row) => mapProduct(row))
+      const mapped = (data ?? []).map((row) => mapProduct(row))
+      return includeInactive ? mapped : mapped.filter((product) => product.is_active)
     },
     staleTime: 2 * 60 * 1000,
   })
